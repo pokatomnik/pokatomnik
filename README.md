@@ -30,6 +30,6 @@ Docker🐋, Nginx🤖, Serverless🌠 (Vercel).
 
 ### Contacts
 
-[Telegram](https://t.me/johndoefoobar) | [Email](mailto:pokatomnik@yandex.ru) | [LinkedIn](https://www.linkedin.com/in/danilian-akhmedzianov-14a789112/)
+[Telegram](https://t.me/jesusscript) | [Email](mailto:pokatomnik@yandex.ru) | [LinkedIn](https://www.linkedin.com/in/danilian-akhmedzianov-14a789112/)
 
 P.S.: Check up my pinned repos, there are some interesting projects I made.
