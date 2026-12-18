@@ -21,6 +21,11 @@
 ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-%233DDC84.svg?style=for-the-badge&logo=android&logoColor=white)
 
+![Codex](https://img.shields.io/badge/Codex-000000?style=for-the-badge&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-%23D97757.svg?style=for-the-badge&logo=claude&logoColor=white)
+![DeepSeek](https://img.shields.io/badge/DeepSeek-%235786FE.svg?style=for-the-badge&logo=deepseek&logoColor=white)
+![OpenCode](https://img.shields.io/badge/opencode-%23000000.svg?style=for-the-badge&logo=opencode&logoColor=ffffff)
+
 **Multi-language software engineer · Rust · Go · TypeScript**
 
 I build across the stack, from browser interfaces and TypeScript libraries to Rust networking tools and Go developer utilities. My work spans frontend engineering at [Samokat](https://samokat.ru), systems programming, HTTP services, terminal applications, and experiments that reveal how language runtimes and frameworks work under the hood.
