@@ -2,6 +2,8 @@
 
 **Frontend engineer · TypeScript & React · Developer tooling in Rust and Go**
 
+![Technology badges: TypeScript, React, Rust, Go, Node.js, Deno, Kotlin, and Docker](./stack-badges.svg)
+
 My professional background is in frontend engineering at [Samokat](https://samokat.ru). I like understanding what happens below the framework API: how state changes reach the DOM, how TypeScript features behave across runtimes, and how to make integration tests reproducible. My open-source work extends that curiosity to HTTP tooling, networking, and terminal applications.
 
 ## 🔍 How I work
