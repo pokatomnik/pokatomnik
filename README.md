@@ -21,26 +21,42 @@
 ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-%233DDC84.svg?style=for-the-badge&logo=android&logoColor=white)
 
-**Frontend engineer · TypeScript & React · Developer tooling in Rust and Go**
+**Multi-language software engineer · Rust · Go · TypeScript**
 
-My professional background is in frontend engineering at [Samokat](https://samokat.ru). I like understanding what happens below the framework API: how state changes reach the DOM, how TypeScript features behave across runtimes, and how to make integration tests reproducible. My open-source work extends that curiosity to HTTP tooling, networking, and terminal applications.
+I build across the stack, from browser interfaces and TypeScript libraries to Rust networking tools and Go developer utilities. My work spans frontend engineering at [Samokat](https://samokat.ru), systems programming, HTTP services, terminal applications, and experiments that reveal how language runtimes and frameworks work under the hood.
 
-## 🔍 How I work
+## 🛠️ Selected completed projects
 
-- **Build small implementations to understand big abstractions.** In [Freakt](https://github.com/pokatomnik/freakt), I built a React-inspired renderer from scratch in TypeScript to explore keyed reconciliation, reactive state, and microtask-batched updates.
-- **Check what actually runs.** My [Stage 3 decorator experiments](https://github.com/pokatomnik/ts-modern-decorators-test) compare behavior across Node.js, Deno, and Bun. [Moby](https://github.com/pokatomnik/moby) explores reactive state outside a full framework.
-- **Make development environments easier to reproduce.** [Mockers](https://github.com/pokatomnik/mockers) turns files into HTTP fixtures so teams can develop and test against predictable responses, including custom status codes, headers, and delays.
-
-## 🛠️ Selected open-source projects
-
-| Project | What it does |
-| --- | --- |
-| [Mockers](https://github.com/pokatomnik/mockers) | Rust HTTP mock server for local development and integration testing. [![Mockers CI](https://github.com/pokatomnik/mockers/actions/workflows/rust.yml/badge.svg)](https://github.com/pokatomnik/mockers/actions/workflows/rust.yml) |
-| [openfortivpn_rs](https://github.com/pokatomnik/openfortivpn_rs) | Rust PPP-over-TLS VPN client with a terminal UI, system tunnel support, and a local SOCKS5 proxy. |
-| [Rigel](https://github.com/pokatomnik/rigel) | Work-in-progress Rust terminal agent with OpenAI-compatible APIs and Model Context Protocol (MCP) integration. |
-| [tasker](https://github.com/pokatomnik/tasker) | Go task runner that puts services, workers, and log streams in a single tiled terminal view. |
+| Project | Language | What it demonstrates |
+| --- | --- | --- |
+| [Mockers](https://github.com/pokatomnik/mockers) | Rust | HTTP mocking server for predictable local development and integration testing, with configurable responses and proxying. [![Mockers CI](https://github.com/pokatomnik/mockers/actions/workflows/rust.yml/badge.svg)](https://github.com/pokatomnik/mockers/actions/workflows/rust.yml) |
+| [openfortivpn_rs](https://github.com/pokatomnik/openfortivpn_rs) | Rust | Fortinet VPN client with a terminal UI, system tunnel mode, and local SOCKS5H proxy. |
+| [tasker](https://github.com/pokatomnik/tasker) | Go | Configurable terminal task runner for launching and monitoring multiple processes in a tiled layout. |
+| [telenotify](https://github.com/pokatomnik/telenotify) | Go | Telegram notification utility. |
+| [Freakt](https://github.com/pokatomnik/freakt) | TypeScript | React-inspired UI library built from scratch to explore component lifecycles, reactive state, and keyed DOM reconciliation. |
+| [Moby](https://github.com/pokatomnik/moby) | TypeScript | Lightweight reactive state library exploring predictable state without framework magic. |
+| [Stage 3 decorator experiments](https://github.com/pokatomnik/ts-modern-decorators-test) | TypeScript | Runnable comparisons of modern TypeScript decorators across Node.js, Deno, and Bun. |
+| [use-idle-memo](https://github.com/pokatomnik/use-idle-memo) | TypeScript | React hook exploring deferred memoization with `requestIdleCallback`. |
+| [rayconf](https://github.com/pokatomnik/rayconf) | Rust | CLI for managing XRay configurations. |
+| [backdown](https://github.com/pokatomnik/backdown) | Go | WebDAV-based backup utility. |
 
 ## ⚙️ Technology stack
+
+**Strongest focus: Rust · Go · TypeScript**
+
+### Rust
+
+Rust projects include HTTP services, networking clients, CLI tools, and developer utilities. I have worked on handling asynchronous I/O, configuration and error handling, HTTP request flows, and terminal-based interfaces.
+
+### Go
+
+I use Go to build practical utilities and process-oriented tools, including a configurable multi-process task runner, a Telegram notification utility, and a WebDAV backup tool.
+
+### TypeScript
+
+My TypeScript work ranges from frontend and React projects to framework and language explorations: a React-inspired renderer, reactive state libraries, hooks, and runtime comparisons for Stage 3 decorators.
+
+### Broader stack
 
 | Area | Technologies |
 | --- | --- |
